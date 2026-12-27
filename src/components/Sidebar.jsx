@@ -25,7 +25,7 @@ export default function Sidebar({ activeTab, onSelectTab, urgentCount = 0 }) {
       <header className="md:hidden sticky top-0 z-30 flex items-center justify-between px-4 py-3 bg-pantry-card/95 backdrop-blur border-b border-pantry-border">
         <div className="flex items-center gap-2.5">
           <img
-            src="/icon.png"
+            src="icon.png"
             alt="FreshTrack logo"
             className="w-10 h-10 rounded-lg object-contain"
           />
@@ -40,7 +40,7 @@ export default function Sidebar({ activeTab, onSelectTab, urgentCount = 0 }) {
       <aside className="hidden md:flex flex-col w-64 min-h-screen bg-pantry-card border-r border-pantry-border shrink-0">
         <div className="flex items-center gap-3 px-5 py-5 border-b border-pantry-border/70">
           <img
-            src="/icon.png"
+            src="icon.png"
             alt="FreshTrack logo"
             className="w-10 h-10 rounded-lg object-contain"
           />
